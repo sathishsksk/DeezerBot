@@ -1,4 +1,4 @@
 python-telegram-bot==20.7
-deezer-downloader==1.1.0
+deezer-downloader==2.0.0
 aiohttp==3.9.5
 mutagen==1.47.0
